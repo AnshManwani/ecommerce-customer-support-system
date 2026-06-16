@@ -1,0 +1,16 @@
+[project]
+name = "customer-support-system"
+version = "0.1.0"
+description = "Ecommerce Customer Support Multi-Agent System for Band of Agents Hackathon"
+requires-python = ">=3.11"
+
+dependencies = [
+    "band-sdk[langgraph]",
+    "langchain-groq",
+    "openpyxl>=3.1.5",
+    "python-dotenv",
+    "pyyaml>=6.0.3",
+    "streamlit>=1.58.0",
+    "streamlit-extras",
+    "streamlit-lottie",
+]
