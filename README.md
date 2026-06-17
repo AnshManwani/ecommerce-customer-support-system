@@ -273,13 +273,13 @@ BandSupport is not a simple script that wraps LLM calls. The system relies entir
 
 ### Optimal Combination Rationale
 * **GPT-4o for Quality Control:** Evaluation requires advanced logical reasoning and strict adherence to organizational policy constraints. `GPT-4o` provides superior instruction-following capabilities for scoring.
-* **Qwen2.5-72B for Execution:** Routing and searching are structured, repeatable processes. Hosting `Qwen2.5-72B` on Featherless AI gives us access to a highly competitive 72B parameter open-weights model, maintaining fast response times and low per-token execution costs.
+* **Qwen2.5 for Execution:** Routing and searching are structured, repeatable processes. Hosting `Qwen2.5-72B` on Featherless AI gives us access to a highly competitive 72B parameter open-weights model, maintaining fast response times and low per-token execution costs.
 
 ---
 
 ## 13. Demo
 
-**Live Web App:** [Visit the Streamlit Dashboard](https://share.streamlit.io/username/repo)
+**Live Web App:** [Visit the Streamlit Dashboard]([https://share.streamlit.io/username/repo](https://ecommerce-customer-support-system-srd4mhqpinbrtthwxsoamz.streamlit.app/))
 
 
 ## 14. Hackathon Track & Partner Prizes
