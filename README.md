@@ -49,7 +49,7 @@ Customer Complaint
       v
 [Triage Agent] ----Band @mention---->  [Support Agent] ----Band @mention----> [Manager Agent]
 Featherless AI                         Featherless AI                          AI/ML API
-Qwen2.5-72B                           Qwen2.5-72B                             GPT-4o
+Qwen2.5                                Qwen2.5                                  GPT-4o
 categorize_complaint()                 search_faq()                            evaluate_solution()
       |                                      |                                       |
       v                                      v                                       v
@@ -112,7 +112,7 @@ Traditional agent frameworks rely on central orchestration loops that run sequen
 | **Band SDK** (`thenvoi`) | Core peer-to-peer collaboration and real-time WebSocket communication | Latest |
 | **LangGraph** | Local agent runtime state machine and memory management | Latest |
 | **AI/ML API** | Manager Agent LLM host | `gpt-4o` |
-| **Featherless AI** | Triage and Support Agent LLM host | `Qwen/Qwen2.5-72B-Instruct` |
+| **Featherless AI** | Triage and Support Agent LLM host | `Qwen/Qwen2.5` |
 | **Streamlit** | Live frontend visualization, logs, and pipeline monitoring | Latest |
 | **Python** | System runtime environment | `3.11+` |
 | **openpyxl** | Excel integration to read FAQ databases | Latest |
@@ -268,18 +268,18 @@ BandSupport is not a simple script that wraps LLM calls. The system relies entir
 | API Provider | Agent Node | LLM Model | Core Purpose | Estimated Credits Used |
 | :--- | :--- | :--- | :--- | :--- |
 | **AI/ML API** | Manager Agent | `gpt-4o` | High-accuracy auditing, grading, and final policy alignment checks 
-| **Featherless AI** | Triage Agent | `Qwen2.5-72B-Instruct` | Fast classification, parameter extraction 
-| **Featherless AI** | Support Agent | `Qwen2.5-72B-Instruct` | FAQ contextual search, text synthesis 
+| **Featherless AI** | Triage Agent | `Qwen2.5` | Fast classification, parameter extraction 
+| **Featherless AI** | Support Agent | `Qwen2.5` | FAQ contextual search, text synthesis 
 
 ### Optimal Combination Rationale
 * **GPT-4o for Quality Control:** Evaluation requires advanced logical reasoning and strict adherence to organizational policy constraints. `GPT-4o` provides superior instruction-following capabilities for scoring.
-* **Qwen2.5 for Execution:** Routing and searching are structured, repeatable processes. Hosting `Qwen2.5-72B` on Featherless AI gives us access to a highly competitive 72B parameter open-weights model, maintaining fast response times and low per-token execution costs.
+* **Qwen2.5 for Execution:** Routing and searching are structured, repeatable processes. Hosting `Qwen2.5-72B` on Featherless AI gives us access to a highly competitive  parameter open-weights model, maintaining fast response times and low per-token execution costs.
 
 ---
 
 ## 13. Demo
 
-**Live Web App:** [Visit the Streamlit Dashboard]([https://share.streamlit.io/username/repo](https://ecommerce-customer-support-system-srd4mhqpinbrtthwxsoamz.streamlit.app/))
+**Live Web App:** [Visit the Streamlit Dashboard](https://share.streamlit.io/username/repo](https://ecommerce-customer-support-system-srd4mhqpinbrtthwxsoamz.streamlit.app/)
 
 
 ## 14. Hackathon Track & Partner Prizes
@@ -289,7 +289,7 @@ This project is built specifically to automate the complex, internal workflows o
 
 ### Partner Prizes
 * **AI/ML API Partner Prize:** The Manager Agent utilizes AI/ML API's `gpt-4o` endpoint for deep evaluation, automated grading, and final compliance auditing.
-* **Featherless AI Partner Prize:** Both the Triage and Support Agents utilize Featherless AI's hosting of `Qwen2.5-72B-Instruct` to run high-throughput text processing and lookup tasks cost-effectively.
+* **Featherless AI Partner Prize:** Both the Triage and Support Agents utilize Featherless AI's hosting of `Qwen2.5` to run high-throughput text processing and lookup tasks cost-effectively.
 
 ### Judging Criteria Addressed
 * **Application of Technology:** Real-world WebSocket implementation using the Band SDK for decentralized coordination.
